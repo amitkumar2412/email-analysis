@@ -1,0 +1,11 @@
+user_id,sender,subject,body,received_at,message_id
+user_101,jane.doe@acme.com,Loving the new dashboard,"Hi team, just wanted to say the new analytics dashboard you shipped last week is fantastic. Our whole ops team is using it daily now. Great work!",2026-09-01 09:12:00,msg-1001
+user_102,bob.chen@northwind.com,Still waiting on refund,"This is the third time I'm emailing about my refund request from three weeks ago. I have not received any update and I'm getting frustrated. Please process this immediately.",2026-09-02 14:03:00,msg-1002
+user_103,unknown@freemoney-now.biz,YOU HAVE WON!!,"Congratulations!! You have been selected to receive $5,000,000 USD. Click here and provide your bank details to claim your prize now!",2026-09-02 15:45:00,msg-1003
+user_104,marta.silva@globex.com,Re: contract renewal,"Thanks for reaching out about the renewal. Let me check internally and get back to you at some point. Not sure yet what our plans are.",2026-09-03 08:20:00,msg-1004
+user_105,tom.reid@initech.com,Quick question about pricing,"Hey, could you send over your current enterprise pricing tiers? We're evaluating a few vendors for next quarter.",2026-09-03 11:00:00,msg-1005
+user_101,jane.doe@acme.com,Small bug report,"Noticed the export button on the reports page throws an error on Safari. Not urgent but wanted to flag it.",2026-09-04 10:30:00,msg-1006
+user_106,priya.nair@umbrella.co,Extremely disappointed,"Your support team has ignored my last four emails. This is unacceptable for a paying customer. I am considering canceling our contract.",2026-09-04 16:12:00,msg-1007
+user_102,bob.chen@northwind.com,Following up again,"Any update on my refund? I've been more than patient at this point.",2026-09-05 09:00:00,msg-1008
+user_107,legal@totally-real-bank.ru,Urgent account verification required,"Your account has been suspended. Verify your identity within 24 hours by replying with your login credentials.",2026-09-05 12:00:00,msg-1009
+user_104,marta.silva@globex.com,Re: Re: contract renewal,"We'll circle back on this later, still discussing internally, no firm timeline yet.",2026-09-06 09:40:00,msg-1010
